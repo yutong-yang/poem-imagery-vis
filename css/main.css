@@ -1,0 +1,70 @@
+span, text, button, input, select, textarea, table{
+	color: black;
+	fill: black;
+    font-size: 14px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+select, input, button {
+    height: 20px;
+	width: 12%;
+	background-color: white;
+    color: black;
+    border: 0.2px solid #111; /* Green */
+	font-family: '../fonts/FZGuoMeiJinDaoTi.TTF';
+  	/*src: url('../fonts/FZGuoMeiJinDaoTi.TTF');*/
+    outline: none;
+}
+
+.tooltip{
+	position: absolute;
+	width: 120px;
+	height: auto;
+	font-family: simsun;
+	font-size: 14px;
+	text-align: center;
+	border-style: solid;
+	border-width: 1px;
+	background-color: white;
+	border-radius: 5px;
+	/*opacity: 0;*/
+}
+
+#left-div{
+	font-size: 70px;
+	font-family: "STFangsong";  /* STFangsong STKaiti STSong */
+}
+
+#view1 {
+	height: 100%;
+	width: 100%;
+}
+
+#view2 {
+	height: 100%;
+	width: 100%;
+}
+
+#river {
+	height: 50%;
+	width: 100%;
+}
+
+#river2 {
+	left: 20px;
+	height: 100%;
+	width: 100%;
+}
+
+#river3 {
+	left: 20px;
+	height: 100%;
+	width: 100%;
+}
+
+
+#bubble {
+	left: 20px;
+	height: 100%;
+	width: 100%;
+}

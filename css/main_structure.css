@@ -1,0 +1,141 @@
+body {
+	color: #000;
+	/*background-color: #d7d1c5;*/
+
+    background-image:url('../background/beijing.png');
+    background-size:1600px;
+    opacity:0.8;
+    SCROLLBAR-FACE-COLOR:  #ffcc99;
+    width: 100%;
+    height: 100%;
+    /*overflow: auto;*/
+    overflow: hidden;
+}
+
+.outer-div{
+	/*background-color: #d7d1c5; !*#f3ecde*!*/
+	/*border-radius: 7px;*/
+    border: 3px solid #e1ddd4; /* #2e2a20    #e1ddd4 */
+    box-sizing: border-box
+}
+
+.block-div {
+	height: 100%;
+	border-radius: 7px;
+}
+
+#content-div {
+	width: 100%;
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+#left-div {
+    position: absolute;
+    top: 0px;
+    left: 10px;
+    width: 6%;
+    height:100%;
+}
+#first-div {
+
+    /*opacity:0.8;*/
+    position: absolute;
+    /*top: 1%;*/
+    /*bottom: 1%;*/
+    left: 10%;
+    width: 90%;
+    height: 100%;
+}
+
+
+#first-river-div {
+    background-image:url('../background/唐_ciyun1.png');
+    /*先唐_ciyun1*/
+    /*tang_ciyun1*/
+    /*song_ciyun1*/
+    /*yuan_ciyun1*/
+    /*ming_ciyun1*/
+    /*qing_ciyun1*/
+    /*近代_ciyun1*/
+    background-size:1300px;
+    background-repeat:no-repeat;
+    background-position: 200% 10%;
+    background-color: transparent;
+    position: absolute;
+    opacity:0.8;
+    top: 50%;
+    left: -3%;
+    width: 100%;
+    height: 50%;  /*48*/
+    /*bottom: 10%;*/
+}
+
+#first-qipao-div {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 80%;
+    height:50%;
+}
+
+#first-pie-div {
+    position: absolute;
+    top: 0%;
+    left: 63%;
+    width: 40%;
+    height:50%;
+}
+
+#middle-div {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 25%;
+    width: 50%;
+    height: 100%;
+}
+#middle-top-div {
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 70%;
+}
+#middle-bottom-div {
+    position: absolute;
+    top: 70%;
+    width: 100%;
+    height: 30%;
+}
+
+#right-div {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    left: 75%;
+    width: 25%;
+    height: 100%;
+}
+#right-top-div {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 100%;
+    height: 30%;
+}
+#right-middle-div {
+    position: absolute;
+    top: 30%;
+    width: 100%;
+    height: 30%;
+}
+#right-bottom-div {
+    position: absolute;
+    top: 60%;
+    bottom: 0px;
+    width: 100%;
+    height: 40%;
+}
